@@ -3,6 +3,7 @@
 This project focuses on analyzing bike purchase behaviour using Microsoft Excel. The objective is to identify customer characteristics and lifestyle factors associated with bike purchasing decisions and uncover patterns that can help businesses understand their target customers.
 
 The analysis is based on a dataset of 1,000 customers, containing information such as income, age, gender, marital status, education, occupation, number of children, car ownership, commute distance, region and bike purchase status.
+
 <img width="464" height="296" alt="image" src="https://github.com/user-attachments/assets/e27384ed-2b2c-4aed-86e2-85e685a65dfc" />
 
 ## Business Objectives
