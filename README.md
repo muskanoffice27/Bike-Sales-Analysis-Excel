@@ -67,7 +67,7 @@ Based on the observed customer purchasing patterns, the following strategies cou
 
 ## Project Files
 
-Excel Workbook: Contains the original dataset, cleaned data, dashboard calculations, PivotTable analysis and interactive dashboard.
+Excel Workbook: Contains the original dataset, cleaned data, dashboard calculations, PivotTable analysis and interactive dashboard. <a href="https://github.com/muskanoffice27/Bike-Sales-Analysis-Excel/blob/main/Bike%20Sales%20data.xlsx">Excel File Link</a>
 
 ## Author
 
